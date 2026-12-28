@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+
+# Modèles du mode test rapide (QUICK = True)
+models/*_6000.pt
+models/*_6000.json
